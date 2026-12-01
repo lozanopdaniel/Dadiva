@@ -2,7 +2,7 @@
 
 Carta de precios de **Dádiva · repostería de detalle**: tres leches, marquesa, cookies y cajas regalo, hechos en casa en Alcorcón (junto al metro Puerta del Sur).
 
-**👉 Ver la carta:** https://lozanopdaniel.github.io/dadiva/
+**👉 Ver la carta:** https://dadivareposteria.com/
 
 **Pedidos:** por mensaje directo en Instagram, [@dadiva.reposteria](https://www.instagram.com/dadiva.reposteria/).
 
